@@ -1,0 +1,31 @@
+{
+  "destinations": [
+    {
+      "name": "Paris",
+      "country": "France",
+      "region": "Europe",
+      "description": "The City of Light, known for art, culture, and romance",
+      "best_months": ["April", "May", "September", "October"],
+      "currency": "EUR",
+      "attractions": ["Eiffel Tower", "Louvre Museum", "Notre-Dame", "Arc de Triomphe"]
+    },
+    {
+      "name": "Tokyo",
+      "country": "Japan",
+      "region": "Asia",
+      "description": "Modern metropolis blending tradition and technology",
+      "best_months": ["April", "May", "October", "November"],
+      "currency": "JPY",
+      "attractions": ["Senso-ji Temple", "Tokyo Tower", "Shibuya Crossing", "Meiji Shrine"]
+    },
+    {
+      "name": "Barcelona",
+      "country": "Spain",
+      "region": "Europe",
+      "description": "Vibrant city with unique architecture and Mediterranean beaches",
+      "best_months": ["May", "June", "September", "October"],
+      "currency": "EUR",
+      "attractions": ["Sagrada Familia", "Park Güell", "Gothic Quarter", "Beach"]
+    }
+  ]
+}

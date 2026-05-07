@@ -1,0 +1,34 @@
+{
+  "activities": [
+    {
+      "name": "City Walking Tour",
+      "category": "culture",
+      "difficulty": "easy",
+      "duration_hours": 3
+    },
+    {
+      "name": "Museum Visit",
+      "category": "culture",
+      "difficulty": "easy",
+      "duration_hours": 4
+    },
+    {
+      "name": "Food Tasting Tour",
+      "category": "food",
+      "difficulty": "easy",
+      "duration_hours": 3
+    },
+    {
+      "name": "Hiking Adventure",
+      "category": "adventure",
+      "difficulty": "medium",
+      "duration_hours": 6
+    },
+    {
+      "name": "Beach Day",
+      "category": "relaxation",
+      "difficulty": "easy",
+      "duration_hours": 8
+    }
+  ]
+}
